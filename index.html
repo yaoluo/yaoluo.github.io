@@ -14,8 +14,8 @@
       --heading: #111111;
       --link: #2a6fb0;
       --border: #e6e6e6;
-      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
-      --max: 1080px;
+      --sans: "Helvetica", "Arial", sans-serif;
+      --max: 1240px;
       --side: 260px;
     }
 
@@ -64,10 +64,10 @@
     .page {
       max-width: var(--max);
       margin: 0 auto;
-      padding: 3rem 2rem 4rem;
+      padding: 2.25rem 2rem 3rem;
       display: grid;
       grid-template-columns: var(--side) 1fr;
-      gap: 3.5rem;
+      gap: 3rem;
       align-items: start;
     }
 
@@ -118,13 +118,13 @@
     .author-links .val { word-break: break-word; }
 
     /* ── CONTENT ── */
-    .content { min-width: 0; max-width: 720px; }
+    .content { min-width: 0; }
 
-    section { margin-bottom: 3rem; scroll-margin-top: 1.5rem; }
+    section { margin-bottom: 2.25rem; scroll-margin-top: 1.5rem; }
     section:last-child { margin-bottom: 0; }
 
     h2 {
-      font-size: 1.4rem;
+      font-size: 1.7rem;
       font-weight: 700;
       color: var(--heading);
       margin-bottom: 1rem;
@@ -132,49 +132,30 @@
       border-bottom: 1px solid var(--border);
     }
     h3 {
-      font-size: 1rem;
+      font-size: 1.15rem;
       font-weight: 700;
       color: var(--heading);
-      margin: 1.4rem 0 0.6rem;
+      margin: 1.1rem 0 0.4rem;
     }
-    p { margin-bottom: 1rem; }
+    p { margin-bottom: 0.8rem; }
     p:last-child { margin-bottom: 0; }
 
     .lead { font-size: 1.05rem; }
 
     /* ── PUBLICATIONS ── */
-    .pub-list { list-style: none; counter-reset: pub; }
-    .pub-item {
-      display: grid;
-      grid-template-columns: 2rem 1fr;
-      gap: 0 0.5rem;
-      padding: 0.85rem 0;
-      border-bottom: 1px solid var(--border);
-    }
-    .pub-item:last-child { border-bottom: none; }
-    .pub-num { color: var(--muted); font-size: 0.9rem; }
-    .pub-title { font-weight: 400; color: var(--heading); }
-    .pub-authors { font-size: 0.92rem; color: var(--text); }
-    .pub-authors strong { font-weight: 700; }
-    .pub-venue { font-size: 0.92rem; color: var(--text); font-style: italic; }
-    .pub-venue a { font-style: normal; }
-    .tag {
-      display: inline-block;
-      font-size: 0.85rem;
-      color: var(--link);
-      border: 1px solid var(--border);
-      border-radius: 3px;
-      padding: 0.05rem 0.4rem;
-      margin-top: 0.25rem;
-    }
-    .tag:hover { text-decoration: none; border-color: var(--link); }
+    .pub-list { list-style: none; }
+    .pub-item { margin-bottom: 0.9rem; line-height: 1.55; }
+    .pub-num { color: var(--heading); font-weight: 700; margin-right: 0.15rem; }
+    .pub-title { color: var(--heading); }
+    .pub-item strong { font-weight: 700; }
+    .pub-news { font-size: 0.92rem; }
 
     /* ── LISTS ── */
     .item {
       display: flex;
       justify-content: space-between;
       gap: 1rem;
-      padding: 0.6rem 0;
+      padding: 0.45rem 0;
       border-bottom: 1px solid var(--border);
     }
     .item:last-child { border-bottom: none; }
@@ -248,7 +229,7 @@
         <h2>About</h2>
         <p>
           I am a postdoctoral researcher in Applied Physics at the California Institute of Technology, working with
-          <a href="http://bernardi.caltech.edu/people/index.html" target="_blank">Prof. Marco Bernardi</a>.
+          <a href="https://bernardi.caltech.edu/people/marco-bernardi" target="_blank">Prof. Marco Bernardi</a>.
           I completed my Ph.D. in Applied Physics at Caltech in 2026 and received my B.S. in Physics from Nanjing University in 2020, graduating with honors.
         </p>
         <p>
@@ -256,7 +237,7 @@
           I develop first-principles methods to study quantum interactions in materials — including electron–phonon coupling,
           polaron physics, and anharmonic phonon interactions — and leverage machine learning and data-driven techniques
           to make these calculations more efficient and scalable. Recent highlights include a first-principles diagrammatic
-          Monte Carlo approach for polarons and a tensor learning framework for compressing many-phonon interactions.
+          Monte Carlo approach for polarons and tensor learning frameworks for compressing electron–phonon and many-phonon interactions.
         </p>
         <p>
           I am the recipient of the 2026 <a href="https://www.eas.caltech.edu/news/yao-luo-receives-2026-milton-and-francis-clauser-doctoral-prize" target="_blank">Milton and Francis Clauser Doctoral Prize</a> — awarded annually to the single Caltech
@@ -281,9 +262,9 @@
           from complex oxides to halide perovskites. I develop first-principles electron–phonon diagrammatic Monte Carlo (FEP-DMC) methods
           that sum Feynman diagrams to high order, enabling quantitatively accurate, parameter-free simulations of polaron formation energy,
           spectral functions, and temperature-dependent mobility in both weak- and strong-coupling regimes
-          <a href="https://doi.org/10.1038/s41567-025-02954-1" target="_blank">[3]</a>. In close collaboration with experiment,
+          <a href="https://doi.org/10.1038/s41567-025-02954-1" target="_blank">[5]</a>. In close collaboration with experiment,
           the FEP-DMC–predicted mobility of anatase TiO<sub>2</sub> is in excellent agreement with measurements
-          <a href="https://doi.org/10.1088/1361-6633/ae3c3e" target="_blank">[1]</a>. This research was featured on
+          <a href="https://doi.org/10.1088/1361-6633/ae3c3e" target="_blank">[4]</a>. This research was featured on
           <a href="https://www.caltech.edu/about/news/adding-up-feynman-diagrams-to-make-predictions-about-real-materials" target="_blank">Caltech News</a>.
         </p>
 
@@ -294,8 +275,9 @@
           interaction data by 2–3 orders of magnitude while preserving quantitative accuracy across a broad range of properties —
           including mobility, spin relaxation time, BCS superconducting T<sub>c</sub>, and thermal conductivity — making large-scale and
           high-order diagrammatic calculations tractable for realistic materials
+          <a href="https://arxiv.org/abs/2611.36608" target="_blank">[1]</a>,
           <a href="https://doi.org/10.1103/nmgj-yq1g" target="_blank">[2]</a>,
-          <a href="https://doi.org/10.1103/PhysRevX.14.021023" target="_blank">[4]</a>. Featured on Caltech News:
+          <a href="https://doi.org/10.1103/PhysRevX.14.021023" target="_blank">[3]</a>. Featured on Caltech News:
           <a href="https://www.caltech.edu/about/news/new-ai-technique-unravels-quantum-atomic-vibrations-in-materials" target="_blank">New AI Technique Unravels Quantum Atomic Vibrations</a> and
           <a href="https://www.caltech.edu/about/news/speeding-up-calculations-that-reveal-how-electrons-interact-in-materials" target="_blank">Speeding Up Calculations That Reveal How Electrons Interact</a>.
         </p>
@@ -304,93 +286,82 @@
       <!-- PUBLICATIONS -->
       <section id="publications">
         <h2>Selected Publications</h2>
+        <h3>Data-Driven Compression of Quantum Interactions</h3>
         <ol class="pub-list">
 
           <li class="pub-item">
-            <span class="pub-num">[1]</span>
-            <div>
-              <div class="pub-title">Understanding polaronic transport in complex oxides by combining precise synthesis and first-principles many-body theory</div>
-              <div class="pub-authors">F. Liu*, Z. Yang*, <strong>Y. Luo*</strong>, S. Guo, C. Zhang, S. Choo, X. Xu, S. G. Jeong, J. S. Kumar, X. Wang, A. Mkhoyan, M. Bernardi &amp; B. Jalan <em>(* equal contribution)</em></div>
-              <div class="pub-venue"><a href="https://doi.org/10.1088/1361-6633/ae3c3e" target="_blank">Rep. Prog. Phys. 2026 · 89, 028003</a></div>
-              <a class="tag" href="https://physicsworld.com/a/how-polarons-travel-through-tio%E2%82%82/" target="_blank">Physics World: How Polarons Travel through TiO₂</a>
-            </div>
+            <b class="pub-num">1</b> <strong>Y. Luo</strong>, S. S. Seshan, K. Le, M. Bernardi<br>
+              <span class="pub-title">A Compact Tensor Representation of Electron-Phonon Interactions.</span><br>
+              <i>Submitted.</i> <a href="https://arxiv.org/abs/2611.36608" target="_blank">arXiv 2611.36608</a>
           </li>
 
           <li class="pub-item">
-            <span class="pub-num">[2]</span>
-            <div>
-              <div class="pub-title">Tensor Learning and Compression of N-Phonon Interactions</div>
-              <div class="pub-authors"><strong>Y. Luo</strong>, D. Mangtani, S. Peng, J. Yao, S. Kliavinek &amp; M. Bernardi</div>
-              <div class="pub-venue"><a href="https://doi.org/10.1103/nmgj-yq1g" target="_blank">Phys. Rev. Lett. 2025 · 135, 126101</a></div>
-              <a class="tag" href="https://www.caltech.edu/about/news/new-ai-technique-unravels-quantum-atomic-vibrations-in-materials" target="_blank">Caltech News</a>
-            </div>
+            <b class="pub-num">2</b> <strong>Y. Luo</strong>, D. Mangtani, S. Peng, J. Yao, S. Kliavinek, M. Bernardi<br>
+              <span class="pub-title">Tensor Learning and Compression of N-Phonon Interactions.</span><br>
+              <a href="https://doi.org/10.1103/nmgj-yq1g" target="_blank"><i>Physical Review Letters</i> <b>2025</b>, 135, 126101</a><br>
+              <span class="pub-news">See <a href="https://www.caltech.edu/about/news/new-ai-technique-unravels-quantum-atomic-vibrations-in-materials" target="_blank">Caltech News</a>.</span>
           </li>
 
           <li class="pub-item">
-            <span class="pub-num">[3]</span>
-            <div>
-              <div class="pub-title">First-principles diagrammatic Monte Carlo for electron–phonon interactions and polaron</div>
-              <div class="pub-authors"><strong>Y. Luo</strong>, J. Park &amp; M. Bernardi</div>
-              <div class="pub-venue"><a href="https://doi.org/10.1038/s41567-025-02954-1" target="_blank">Nature Physics 2025 · 21, 1275–1282</a></div>
-              <a class="tag" href="https://www.caltech.edu/about/news/adding-up-feynman-diagrams-to-make-predictions-about-real-materials" target="_blank">Caltech News</a>
-              <a class="tag" href="https://physicsworld.com/a/feynman-diagrams-provide-insight-into-quasiparticles-in-solids/" target="_blank">Physics World</a>
-            </div>
+            <b class="pub-num">3</b> <strong>Y. Luo</strong>, D. Desai, B. K. Chang, J. Park, M. Bernardi<br>
+              <span class="pub-title">Data-Driven Compression of Electron-Phonon Interactions.</span><br>
+              <a href="https://doi.org/10.1103/PhysRevX.14.021023" target="_blank"><i>Physical Review X</i> <b>2024</b>, 14, 021023</a><br>
+              <span class="pub-news">See <a href="https://www.caltech.edu/about/news/speeding-up-calculations-that-reveal-how-electrons-interact-in-materials" target="_blank">Caltech News</a>.</span>
+          </li>
+
+        </ol>
+
+        <h3>First-principles Many-Body Simulation: Polaron</h3>
+        <ol class="pub-list">
+
+          <li class="pub-item">
+            <b class="pub-num">4</b> F. Liu*, Z. Yang*, <strong>Y. Luo*</strong>, S. Guo, C. Zhang, S. Choo, X. Xu, S. G. Jeong, J. S. Kumar, X. Wang, A. Mkhoyan, M. Bernardi, B. Jalan <em>(* equal contribution)</em><br>
+              <span class="pub-title">Understanding polaronic transport in complex oxides by combining precise synthesis and first-principles many-body theory.</span><br>
+              <a href="https://doi.org/10.1088/1361-6633/ae3c3e" target="_blank"><i>Reports on Progress in Physics</i> <b>2026</b>, 89, 028003</a><br>
+              <span class="pub-news">See <a href="https://physicsworld.com/a/how-polarons-travel-through-tio%E2%82%82/" target="_blank">Physics World: How Polarons Travel through TiO₂</a>.</span>
           </li>
 
           <li class="pub-item">
-            <span class="pub-num">[4]</span>
-            <div>
-              <div class="pub-title">Data-Driven Compression of Electron-Phonon Interactions</div>
-              <div class="pub-authors"><strong>Y. Luo</strong>, D. Desai, B. K. Chang, J. Park &amp; M. Bernardi</div>
-              <div class="pub-venue"><a href="https://doi.org/10.1103/PhysRevX.14.021023" target="_blank">Physical Review X 2024 · 14, 021023</a></div>
-              <a class="tag" href="https://www.caltech.edu/about/news/speeding-up-calculations-that-reveal-how-electrons-interact-in-materials" target="_blank">Caltech News</a>
-            </div>
+            <b class="pub-num">5</b> <strong>Y. Luo</strong>, J. Park, M. Bernardi<br>
+              <span class="pub-title">First-principles diagrammatic Monte Carlo for electron–phonon interactions and polaron.</span><br>
+              <a href="https://doi.org/10.1038/s41567-025-02954-1" target="_blank"><i>Nature Physics</i> <b>2025</b>, 21, 1275</a><br>
+              <span class="pub-news">See <a href="https://www.caltech.edu/about/news/adding-up-feynman-diagrams-to-make-predictions-about-real-materials" target="_blank">Caltech News</a> and <a href="https://physicsworld.com/a/feynman-diagrams-provide-insight-into-quasiparticles-in-solids/" target="_blank">Physics World</a>.</span>
           </li>
 
           <li class="pub-item">
-            <span class="pub-num">[5]</span>
-            <div>
-              <div class="pub-title">Comparison of the canonical transformation and energy functional formalisms for ab initio calculations of self-localized polarons</div>
-              <div class="pub-authors"><strong>Y. Luo</strong>, B. K. Chang &amp; M. Bernardi</div>
-              <div class="pub-venue"><a href="https://doi.org/10.1103/PhysRevB.105.155132" target="_blank">Physical Review B 2022 · 105, 155132</a></div>
-            </div>
+            <b class="pub-num">6</b> <strong>Y. Luo</strong>, B. K. Chang, M. Bernardi<br>
+              <span class="pub-title">Comparison of the canonical transformation and energy functional formalisms for ab initio calculations of self-localized polarons.</span><br>
+              <a href="https://doi.org/10.1103/PhysRevB.105.155132" target="_blank"><i>Physical Review B</i> <b>2022</b>, 105, 155132</a>
+          </li>
+
+        </ol>
+
+        <h3>Collaborative Works</h3>
+        <ol class="pub-list">
+
+          <li class="pub-item">
+            <b class="pub-num">7</b> K. B. Le, A. Esquembre-Kucukalic, H.-Y. Chen, I. Maliyov, <strong>Y. Luo</strong>, J.-J. Zhou, D. Sangalli, A. Molina-Sánchez, M. Bernardi<br>
+              <span class="pub-title">Magnon-phonon interactions from first principles.</span><br>
+              <a href="https://doi.org/10.1103/489b-n5pd" target="_blank"><i>Physical Review B</i> <b>2025</b>, 112, L180403</a>
           </li>
 
           <li class="pub-item">
-            <span class="pub-num">[6]</span>
-            <div>
-              <div class="pub-title">Magnon-phonon interactions from first principles</div>
-              <div class="pub-authors">K. B. Le, A. Esquembre-Kucukalic, H.-Y. Chen, I. Maliyov, <strong>Y. Luo</strong>, J.-J. Zhou, D. Sangalli, A. Molina-Sánchez &amp; M. Bernardi</div>
-              <div class="pub-venue"><a href="https://doi.org/10.1103/489b-n5pd" target="_blank">Phys. Rev. B 2025 · 112, L180403</a></div>
-            </div>
+            <b class="pub-num">8</b> S. Gao, J.-J. Zhou, <strong>Y. Luo</strong>, M. Bernardi<br>
+              <span class="pub-title">First-principles electron-phonon interactions and electronic transport in large-angle twisted bilayer graphene.</span><br>
+              <a href="https://doi.org/10.1103/PhysRevMaterials.8.L051001" target="_blank"><i>Physical Review Materials</i> <b>2024</b>, 8, L051001</a>
           </li>
 
           <li class="pub-item">
-            <span class="pub-num">[7]</span>
-            <div>
-              <div class="pub-title">First-principles electron-phonon interactions and electronic transport in large-angle twisted bilayer graphene</div>
-              <div class="pub-authors">S. Gao, J.-J. Zhou, <strong>Y. Luo</strong> &amp; M. Bernardi</div>
-              <div class="pub-venue"><a href="https://doi.org/10.1103/PhysRevMaterials.8.L051001" target="_blank">Physical Review Materials 2024 · 8, L051001</a></div>
-            </div>
+            <b class="pub-num">9</b> J. Park, J.-J. Zhou, <strong>Y. Luo</strong>, M. Bernardi<br>
+              <span class="pub-title">Predicting Phonon-Induced Spin Decoherence from First Principles: Colossal Spin Renormalization in Condensed Matter.</span><br>
+              <a href="https://doi.org/10.1103/PhysRevLett.129.197201" target="_blank"><i>Physical Review Letters</i> <b>2022</b>, 129, 197201</a><br>
+              <span class="pub-news">See <a href="https://www.caltech.edu/about/news/new-theory-of-electron-spin-to-aid-quantum-devices" target="_blank">Caltech News</a>.</span>
           </li>
 
           <li class="pub-item">
-            <span class="pub-num">[8]</span>
-            <div>
-              <div class="pub-title">Predicting Phonon-Induced Spin Decoherence from First Principles: Colossal Spin Renormalization in Condensed Matter</div>
-              <div class="pub-authors">J. Park, J.-J. Zhou, <strong>Y. Luo</strong> &amp; M. Bernardi</div>
-              <div class="pub-venue"><a href="https://doi.org/10.1103/PhysRevLett.129.197201" target="_blank">Physical Review Letters 2022 · 129, 197201</a></div>
-              <a class="tag" href="https://www.caltech.edu/about/news/new-theory-of-electron-spin-to-aid-quantum-devices" target="_blank">Caltech News</a>
-            </div>
-          </li>
-
-          <li class="pub-item">
-            <span class="pub-num">[9]</span>
-            <div>
-              <div class="pub-title">Many-body theory of phonon-induced spin relaxation and decoherence</div>
-              <div class="pub-authors">J. Park, <strong>Y. Luo</strong>, J.-J. Zhou &amp; M. Bernardi</div>
-              <div class="pub-venue"><a href="https://doi.org/10.1103/PhysRevB.106.174404" target="_blank">Physical Review B 2022 · 106, 174404</a></div>
-            </div>
+            <b class="pub-num">10</b> J. Park, <strong>Y. Luo</strong>, J.-J. Zhou, M. Bernardi<br>
+              <span class="pub-title">Many-body theory of phonon-induced spin relaxation and decoherence.</span><br>
+              <a href="https://doi.org/10.1103/PhysRevB.106.174404" target="_blank"><i>Physical Review B</i> <b>2022</b>, 106, 174404</a>
           </li>
 
         </ol>
@@ -400,7 +371,15 @@
       <section id="talks">
         <h2>Talks</h2>
         <div class="item">
+          <span>Compressing Quantum Interactions in Materials: From Tensor Learning to Diagrammatics — <em>Eddleman Quantum Institute Collaborative Retreat, Lake Arrowhead, CA</em></span>
+          <span class="meta">2026</span>
+        </div>
+        <div class="item">
           <span>Compressing Quantum Interactions in Matter: From Tensor Learning to Diagrammatics — <em>Postdoc Award Talk, Penn Conference in Theoretical Chemistry, Philadelphia, PA</em></span>
+          <span class="meta">2026</span>
+        </div>
+        <div class="item">
+          <span>First-principles diagrammatic Monte Carlo study of electron–phonon correlation functions in polarons: wavefunction, atomic distortion and tensor decomposition — <em>APS Global Physics Summit, Denver, CO</em></span>
           <span class="meta">2026</span>
         </div>
         <div class="item">
